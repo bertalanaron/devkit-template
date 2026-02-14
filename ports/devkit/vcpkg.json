@@ -1,0 +1,30 @@
+{
+  "name": "devkit",
+  "version": "1.0.0",
+  "description": "DevKit",
+  "license": "BSD-3-Clause",
+  "dependencies": [
+	"sdl3",
+    "glew",
+	{
+      "name": "imgui",
+      "features": [ "opengl3-binding", "sdl3-binding", "docking-experimental" ]
+    },
+	"glm",
+	"stb",
+	"nlohmann-json",
+	"spdlog",
+	"gtest",
+	"assimp",
+	"magic-enum",
+	"yaml-cpp",
+	"nativefiledialog-extended", 
+	"ftxui",
+	"boost-dll",
+	"mini",
+	"poly2tri",
+	"cereal",
+	"vcpkg-cmake",
+	"vcpkg-cmake-config"
+  ]
+}
